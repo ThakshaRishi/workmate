@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>WorkMate</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="top">
+    <div class="brand">
+      <h1>WorkMate</h1>
+      <p data-i18n="tagline">Your service ledger, by voice</p>
+    </div>
+    <div class="top-right">
+      <label class="lang">
+        <span data-i18n="language">Language</span>
+        <select id="lang"></select>
+      </label>
+      <span id="net" class="pill ok" data-i18n="online">Online</span>
+    </div>
+  </header>
+
+  <nav class="tabs" id="tabs">
+    <button data-tab="record" class="active" data-i18n="tab_record">Record</button>
+    <button data-tab="dues" data-i18n="tab_dues">Dues</button>
+    <button data-tab="customers" data-i18n="tab_customers">Customers</button>
+    <button data-tab="reminders" data-i18n="tab_reminders">Reminders</button>
+    <button data-tab="summary" data-i18n="tab_summary">Summary</button>
+  </nav>
+
+  <main>
+    <!-- ============ RECORD ============ -->
+    <section id="tab-record" class="tab active">
+      <div class="card">
+        <div class="mic-row">
+          <button id="mic" class="mic" aria-label="record">
+            <svg viewBox="0 0 24 24" width="30" height="30" aria-hidden="true"><path fill="currentColor" d="M12 15a3 3 0 0 0 3-3V6a3 3 0 0 0-6 0v6a3 3 0 0 0 3 3Zm5-3a5 5 0 0 1-10 0H5a7 7 0 0 0 6 6.92V22h2v-3.08A7 7 0 0 0 19 12h-2Z"/></svg>
+          </button>
+          <div>
+            <div id="mic-label" data-i18n="tap_to_speak">Tap to speak</div>
+            <label class="inline"><input type="checkbox" id="use-browser-sr"> <span data-i18n="browser_speech">Use browser speech recognition</span></label>
+          </div>
+        </div>
+        <div id="hint" class="hint" hidden></div>
+        <textarea id="utterance" rows="2" data-i18n-ph="type_here" placeholder="Type what you would say"></textarea>
+        <div class="row">
+          <button id="analyze" class="primary" data-i18n="analyze">Analyze</button>
+        </div>
+        <div class="samples">
+          <span class="muted" data-i18n="samples">Try a sample sentence</span>
+          <div id="sample-chips" class="chips"></div>
+        </div>
+      </div>
+
+      <div id="card" class="card" hidden></div>
+      <div id="toast" class="toast" hidden></div>
+
+      <div class="card" id="queue-card" hidden>
+        <div class="row between">
+          <h3 data-i18n="offline_queue">Waiting for network / ready to review</h3>
+          <button id="sync" data-i18n="sync_now">Sync now</button>
+        </div>
+        <ul id="queue" class="list"></ul>
+      </div>
+    </section>
+
+    <!-- ============ DUES ============ -->
+    <section id="tab-dues" class="tab"><div id="dues"></div></section>
+
+    <!-- ============ CUSTOMERS ============ -->
+    <section id="tab-customers" class="tab">
+      <input id="cust-search" type="search" placeholder="🔍">
+      <div id="customers"></div>
+      <div id="cust-detail" class="card" hidden></div>
+    </section>
+
+    <!-- ============ REMINDERS ============ -->
+    <section id="tab-reminders" class="tab"><div id="reminders"></div></section>
+
+    <!-- ============ SUMMARY ============ -->
+    <section id="tab-summary" class="tab">
+      <label class="inline"><span data-i18n="month">Month</span> <input id="month" type="month"></label>
+      <div id="summary" class="stats"></div>
+      <button id="seed" class="link" data-i18n="load_demo">Load demo data</button>
+    </section>
+  </main>
+
+  <script src="i18n.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

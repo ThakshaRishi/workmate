@@ -1,0 +1,31 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "WorkMate: run server (F5)",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/run.py",
+      "args": ["--reload"],
+      "console": "integratedTerminal",
+      "cwd": "${workspaceFolder}"
+    },
+    {
+      "name": "WorkMate: run tests",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "pytest",
+      "args": ["-v"],
+      "console": "integratedTerminal",
+      "cwd": "${workspaceFolder}"
+    },
+    {
+      "name": "WorkMate: parse a sentence",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/scripts/parse_cli.py",
+      "args": ["Ramesh-ukku AC service panninen, 500 kuduthan", "--lang", "ta"],
+      "console": "integratedTerminal"
+    }
+  ]
+}

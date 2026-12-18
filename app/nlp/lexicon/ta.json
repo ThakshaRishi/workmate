@@ -1,0 +1,72 @@
+{
+  "code": "ta",
+  "name": "Tamil",
+  "native": "தமிழ்",
+  "bcp47": "ta-IN",
+  "whisper": "ta",
+  "intents": {
+    "CREATE_JOB": [
+      "sari pannen", "sari seithen", "service pannen", "service panninen", "fit pannen", "service done", "job done",
+      "panninen", "pannen", "pannitten", "pannitaen", "maathinen", "mathinen", "maattinen", "seithen", "fixed", "repaired", "replaced", "installed", "serviced",
+      "சரி பண்ணினேன்", "சரி செய்தேன்", "சர்வீஸ் பண்ணினேன்", "சர்வீஸ் செய்தேன்",
+      "பண்ணினேன்", "பண்ணேன்", "பண்ணிட்டேன்", "மாத்தினேன்", "மாற்றினேன்", "செய்தேன்", "செஞ்சேன்"
+    ],
+    "LOG_PAYMENT": [
+      "panam kuduthan", "paisa kuduthan", "kuduthan", "kuduthaanga", "kudutha", "koduthaar", "koduthar", "kudutharu", "kodutthaar",
+      "vaangitten", "vaangunen", "paid", "payment", "advance", "received",
+      "பணம் கொடுத்தார்", "கொடுத்தார்கள்", "கொடுத்தார்", "கொடுத்தான்", "கொடுத்தாங்க", "கொடுத்தாள்", "கொடுத்தனர்",
+      "வாங்கினேன்", "வாங்கிட்டேன்", "அட்வான்ஸ்", "பேமெண்ட்"
+    ],
+    "QUERY": [
+      "evlo kudukanum", "evlo baaki", "thara vendiyathu", "evlo", "evvalavu", "evvalo", "baaki", "bakki", "balance", "pending", "dues", "kudukanum", "kodukkanum", "tharanum",
+      "எவ்வளவு", "எவ்ளோ", "பாக்கி", "கொடுக்கணும்", "கொடுக்க வேண்டும்", "தரணும்", "தர வேண்டும்", "பேலன்ஸ்", "நிலுவை"
+    ]
+  },
+  "query_dues": ["yaar yaar", "yaarukku", "everyone", "all customers", "dues list", "pending list", "baaki list", "யார் யார்", "எல்லோரும்", "பாக்கி பட்டியல்", "நிலுவை பட்டியல்"],
+  "query_month": ["indha maadham", "intha maasam", "indha maasam", "this month", "monthly", "இந்த மாதம்", "மாத மொத்தம்"],
+  "dative": ["-ukku", "-kku", "-ku", "ுக்கு", "க்கு", "ிடம்"],
+  "stopwords": ["rupaai", "rupai", "rupees", "rs", "ac", "enna", "yaar", "indha", "intha", "ரூபாய்", "ரூபா", "ஏசி", "என்ன", "இந்த", "இன்று", "நேற்று"],
+  "numbers": {
+    "words": {
+      "onnu": 1, "rendu": 2, "randu": 2, "moonu": 3, "naalu": 4, "anju": 5, "aaru": 6, "ezhu": 7, "ettu": 8, "onbadhu": 9, "onbathu": 9, "pathu": 10,
+      "irubadhu": 20, "irupathu": 20, "muppadhu": 30, "muppathu": 30, "naarpadhu": 40, "naarpathu": 40, "aimbadhu": 50, "aimbathu": 50,
+      "arubadhu": 60, "arubathu": 60, "ezhubadhu": 70, "ezhubathu": 70, "enbadhu": 80, "enbathu": 80, "thonnooru": 90, "thonnuru": 90,
+      "irunooru": 200, "munnooru": 300, "naanooru": 400, "ainooru": 500, "aarunooru": 600, "aanooru": 600, "ezhunooru": 700, "ettunooru": 800, "ennooru": 800, "thollayiram": 900,
+      "irandaayiram": 2000, "moonaayiram": 3000, "naalaayiram": 4000, "ainthaayiram": 5000, "anjaayiram": 5000, "aaraayiram": 6000, "ezhaayiram": 7000, "ettaayiram": 8000, "onbadhaayiram": 9000, "pathaayiram": 10000,
+      "ஒன்று": 1, "ஒன்னு": 1, "இரண்டு": 2, "ரெண்டு": 2, "மூன்று": 3, "மூணு": 3, "நான்கு": 4, "நாலு": 4, "ஐந்து": 5, "அஞ்சு": 5, "ஆறு": 6, "ஏழு": 7, "எட்டு": 8, "ஒன்பது": 9, "பத்து": 10,
+      "இருபது": 20, "முப்பது": 30, "நாற்பது": 40, "ஐம்பது": 50, "அறுபது": 60, "எழுபது": 70, "எண்பது": 80, "தொண்ணூறு": 90,
+      "இருநூறு": 200, "முன்னூறு": 300, "நானூறு": 400, "ஐநூறு": 500, "அறுநூறு": 600, "எழுநூறு": 700, "எண்ணூறு": 800, "தொள்ளாயிரம்": 900,
+      "இரண்டாயிரம்": 2000, "மூவாயிரம்": 3000, "நாலாயிரம்": 4000, "ஐயாயிரம்": 5000, "ஆறாயிரம்": 6000, "ஏழாயிரம்": 7000, "எட்டாயிரம்": 8000, "ஒன்பதாயிரம்": 9000, "பத்தாயிரம்": 10000
+    },
+    "hundred": ["nooru", "நூறு"],
+    "thousand": ["aayiram", "ஆயிரம்"]
+  },
+  "templates": {
+    "payment_reminder": "வணக்கம் {name}, {service} சேவைக்கான ₹{amount} நிலுவையில் உள்ளது. நன்றி.",
+    "service_reminder": "வணக்கம் {name}, உங்கள் அடுத்த {service} செய்ய வேண்டிய நேரம் ஆகிவிட்டது. வசதியான நாளைத் தெரிவிக்கவும்.",
+    "balance_owes": "{name} ₹{amount} தர வேண்டும்.",
+    "balance_clear": "{name} அவர்களுக்கு நிலுவை இல்லை.",
+    "balance_advance": "{name} ₹{amount} முன்பணம் கொடுத்துள்ளார்.",
+    "unknown_customer": "{name} கிடைக்கவில்லை.",
+    "ask_customer": "எந்த வாடிக்கையாளர்?",
+    "dues_total": "{count} வாடிக்கையாளர்கள் மொத்தம் ₹{amount} தர வேண்டும்.",
+    "dues_none": "நிலுவை எதுவும் இல்லை.",
+    "month_summary": "இந்த மாதம்: கட்டணம் ₹{charges}, வசூல் ₹{collected}.",
+    "saved_job": "சேமிக்கப்பட்டது: {name}, {service}, ₹{amount}.",
+    "saved_payment": "சேமிக்கப்பட்டது: {name} ₹{amount} கொடுத்தார்."
+  },
+  "status_labels": {
+    "NO_ACTIVITY": "பதிவு இல்லை",
+    "ADVANCE": "முன்பணம்",
+    "SETTLED": "முடிந்தது",
+    "PARTIAL": "பகுதி செலுத்தப்பட்டது",
+    "PENDING": "நிலுவை"
+  },
+  "samples": [
+    "Ramesh-ukku AC service panninen, 500 kuduthan",
+    "Suresh 300 kuduthan",
+    "Ramesh evlo kudukanum?",
+    "ரமேஷுக்கு ஏசி சர்வீஸ் பண்ணினேன், ஐநூறு கொடுத்தார்",
+    "ரமேஷ் எவ்வளவு தரணும்?"
+  ]
+}

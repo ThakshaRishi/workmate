@@ -1,0 +1,8 @@
+# Optional: speech recognition + server-side speech output.
+# Install with:  pip install -r requirements-asr.txt
+-r requirements.txt
+faster-whisper>=1.0      # Whisper on CPU (en, ta, te, kn, ml); downloads the model on first use
+gTTS>=2.5                # optional spoken replies when the browser has no voice for the language
+# Optional language-specific fine-tunes (IndicWhisper style), see README "Speech recognition":
+# transformers
+# torch

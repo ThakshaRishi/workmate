@@ -1,0 +1,170 @@
+{
+  "services": {
+    "ac_service": {
+      "label": {"en": "AC service", "ta": "ஏசி சர்வீஸ்", "te": "ఏసీ సర్వీస్", "kn": "ಎಸಿ ಸರ್ವಿಸ್", "ml": "എസി സർവീസ്"},
+      "recurrence_days": 180,
+      "terms": {
+        "all": ["ac service", "ac servicing", "a/c service", "air conditioner service", "split ac service"],
+        "ta": ["ஏசி சர்வீஸ்", "ஏசி சர்வீசு"],
+        "te": ["ఏసీ సర్వీస్", "ఏసీ సర్వీసింగ్"],
+        "kn": ["ಎಸಿ ಸರ್ವಿಸ್"],
+        "ml": ["എസി സർവീസ്", "എസി സർവ്വീസ്"]
+      }
+    },
+    "ac_gas": {
+      "label": {"en": "AC gas filling", "ta": "ஏசி கேஸ் நிரப்புதல்", "te": "ఏసీ గ్యాస్ ఫిల్లింగ్", "kn": "ಎಸಿ ಗ್ಯಾಸ್ ಫಿಲ್ಲಿಂಗ್", "ml": "എസി ഗ്യാസ് ഫില്ലിംഗ്"},
+      "recurrence_days": 365,
+      "terms": {
+        "all": ["ac gas", "gas filling", "gas charging", "gas top up"],
+        "ta": ["கேஸ் ஃபில்லிங்", "கேஸ் நிரப்பு"],
+        "te": ["గ్యాస్ ఫిల్లింగ్"],
+        "kn": ["ಗ್ಯಾಸ್ ಫಿಲ್ಲಿಂಗ್"],
+        "ml": ["ഗ്യാസ് ഫില്ലിംഗ്"]
+      }
+    },
+    "ac_repair": {
+      "label": {"en": "AC repair", "ta": "ஏசி ரிப்பேர்", "te": "ఏసీ రిపేర్", "kn": "ಎಸಿ ರಿಪೇರಿ", "ml": "എസി റിപ്പയർ"},
+      "recurrence_days": null,
+      "terms": {
+        "all": ["ac repair", "ac fix", "ac not cooling"],
+        "ta": ["ஏசி ரிப்பேர்", "ஏசி பழுது"],
+        "te": ["ఏసీ రిపేర్"],
+        "kn": ["ಎಸಿ ರಿಪೇರಿ"],
+        "ml": ["എസി റിപ്പയർ"]
+      }
+    },
+    "wiring": {
+      "label": {"en": "Wiring", "ta": "வயரிங்", "te": "వైరింగ్", "kn": "ವೈರಿಂಗ್", "ml": "വയറിംഗ്"},
+      "recurrence_days": null,
+      "terms": {
+        "all": ["wiring", "rewiring", "electrical work"],
+        "ta": ["வயரிங்"],
+        "te": ["వైరింగ్"],
+        "kn": ["ವೈರಿಂಗ್"],
+        "ml": ["വയറിംഗ്"]
+      }
+    },
+    "fan_repair": {
+      "label": {"en": "Fan repair", "ta": "ஃபேன் ரிப்பேர்", "te": "ఫ్యాన్ రిపేర్", "kn": "ಫ್ಯಾನ್ ರಿಪೇರಿ", "ml": "ഫാൻ റിപ്പയർ"},
+      "recurrence_days": null,
+      "terms": {
+        "all": ["fan repair", "fan service", "ceiling fan"],
+        "ta": ["ஃபேன்", "பேன் ரிப்பேர்"],
+        "te": ["ఫ్యాన్"],
+        "kn": ["ಫ್ಯಾನ್"],
+        "ml": ["ഫാൻ"]
+      }
+    },
+    "pipe_leak": {
+      "label": {"en": "Pipe leak repair", "ta": "பைப் கசிவு", "te": "పైప్ లీక్", "kn": "ಪೈಪ್ ಸೋರಿಕೆ", "ml": "പൈപ്പ് ചോർച്ച"},
+      "recurrence_days": null,
+      "terms": {
+        "all": ["pipe leak", "leakage", "plumbing", "leak"],
+        "ta": ["பைப் லீக்", "கசிவு", "லீக்"],
+        "te": ["పైప్ లీక్", "లీకేజ్", "లీక్"],
+        "kn": ["ಪೈಪ್ ಲೀಕ್", "ಸೋರಿಕೆ"],
+        "ml": ["പൈപ്പ് ലീക്ക്", "ചോർച്ച"]
+      }
+    },
+    "tap_repair": {
+      "label": {"en": "Tap repair", "ta": "குழாய் பழுது", "te": "ట్యాప్ రిపేర్", "kn": "ಟ್ಯಾಪ್ ರಿಪೇರಿ", "ml": "ടാപ്പ് റിപ്പയർ"},
+      "recurrence_days": null,
+      "terms": {
+        "all": ["tap repair", "tap change", "tap fix"],
+        "ta": ["டேப் ரிப்பேர்", "குழாய் பழுது"],
+        "te": ["ట్యాప్ రిపేర్", "కుళాయి రిపేర్"],
+        "kn": ["ಟ್ಯಾಪ್ ರಿಪೇರಿ", "ನಲ್ಲಿ ರಿಪೇರಿ"],
+        "ml": ["ടാപ്പ് റിപ്പയർ"]
+      }
+    },
+    "water_filter": {
+      "label": {"en": "Water filter service", "ta": "வாட்டர் ஃபில்டர் சர்வீஸ்", "te": "వాటర్ ఫిల్టర్ సర్వీస్", "kn": "ವಾಟರ್ ಫಿಲ್ಟರ್ ಸರ್ವಿಸ್", "ml": "വാട്ടർ ഫിൽട്ടർ സർവീസ്"},
+      "recurrence_days": 90,
+      "terms": {
+        "all": ["water filter", "ro service", "ro filter", "purifier"],
+        "ta": ["வாட்டர் ஃபில்டர்", "ஆர்ஓ சர்வீஸ்", "வாட்டர் பியூரிஃபயர்"],
+        "te": ["వాటర్ ఫిల్టర్", "ఆర్వో సర్వీస్"],
+        "kn": ["ವಾಟರ್ ಫಿಲ್ಟರ್", "ಆರ್ಒ ಸರ್ವಿಸ್"],
+        "ml": ["വാട്ടർ ഫിൽട്ടർ", "ആർഒ സർവീസ്"]
+      }
+    },
+    "motor_repair": {
+      "label": {"en": "Motor repair", "ta": "மோட்டார் ரிப்பேர்", "te": "మోటార్ రిపేర్", "kn": "ಮೋಟಾರ್ ರಿಪೇರಿ", "ml": "മോട്ടോർ റിപ്പയർ"},
+      "recurrence_days": null,
+      "terms": {
+        "all": ["motor repair", "motor winding", "pump repair"],
+        "ta": ["மோட்டார் ரிப்பேர்", "மோட்டார் வைண்டிங்"],
+        "te": ["మోటార్ రిపేర్"],
+        "kn": ["ಮೋಟಾರ್ ರಿಪೇರಿ"],
+        "ml": ["മോട്ടോർ റിപ്പയർ"]
+      }
+    },
+    "geyser_repair": {
+      "label": {"en": "Geyser repair", "ta": "கீசர் பழுது", "te": "గీజర్ రిపేర్", "kn": "ಗೀಸರ್ ರಿಪೇರಿ", "ml": "ഗീസർ റിപ്പയർ"},
+      "recurrence_days": null,
+      "terms": {
+        "all": ["geyser", "water heater"],
+        "ta": ["கீசர்"],
+        "te": ["గీజర్"],
+        "kn": ["ಗೀಸರ್"],
+        "ml": ["ഗീസർ"]
+      }
+    },
+    "switchboard": {
+      "label": {"en": "Switchboard work", "ta": "ஸ்விட்ச் போர்டு", "te": "స్విచ్ బోర్డ్", "kn": "ಸ್ವಿಚ್ ಬೋರ್ಡ್", "ml": "സ്വിച്ച് ബോർഡ്"},
+      "recurrence_days": null,
+      "terms": {
+        "all": ["switch board", "switchboard", "mcb"],
+        "ta": ["ஸ்விட்ச் போர்டு", "ஸ்விட்ச்போர்டு"],
+        "te": ["స్విచ్ బోర్డ్"],
+        "kn": ["ಸ್ವಿಚ್ ಬೋರ್ಡ್"],
+        "ml": ["സ്വിച്ച് ബോർഡ്"]
+      }
+    },
+    "carpentry": {
+      "label": {"en": "Carpentry", "ta": "தச்சு வேலை", "te": "కార్పెంటరీ", "kn": "ಕಾರ್ಪೆಂಟರಿ", "ml": "കാർപെന്ററി"},
+      "recurrence_days": null,
+      "terms": {
+        "all": ["door repair", "carpentry", "cupboard", "furniture"],
+        "ta": ["கதவு", "கார்பென்டர்", "அலமாரி"],
+        "te": ["తలుపు", "కార్పెంటరీ", "అల్మారా"],
+        "kn": ["ಬಾಗಿಲು", "ಕಾರ್ಪೆಂಟರಿ", "ಅಲ್ಮೇರಾ"],
+        "ml": ["വാതിൽ", "കാർപെന്ററി", "അലമാര"]
+      }
+    },
+    "fridge_repair": {
+      "label": {"en": "Fridge repair", "ta": "ஃபிரிட்ஜ் பழுது", "te": "ఫ్రిజ్ రిపేర్", "kn": "ಫ್ರಿಜ್ ರಿಪೇರಿ", "ml": "ഫ്രിഡ്ജ് റിപ്പയർ"},
+      "recurrence_days": null,
+      "terms": {
+        "all": ["fridge", "refrigerator"],
+        "ta": ["ஃபிரிட்ஜ்", "பிரிட்ஜ்"],
+        "te": ["ఫ్రిజ్", "ఫ్రిడ్జ్"],
+        "kn": ["ಫ್ರಿಜ್"],
+        "ml": ["ഫ്രിഡ്ജ്"]
+      }
+    },
+    "washing_machine": {
+      "label": {"en": "Washing machine repair", "ta": "வாஷிங் மெஷின்", "te": "వాషింగ్ మెషిన్", "kn": "ವಾಶಿಂಗ್ ಮೆಷಿನ್", "ml": "വാഷിംഗ് മെഷീൻ"},
+      "recurrence_days": null,
+      "terms": {
+        "all": ["washing machine"],
+        "ta": ["வாஷிங் மெஷின்"],
+        "te": ["వాషింగ్ మెషిన్"],
+        "kn": ["ವಾಶಿಂಗ್ ಮೆಷಿನ್"],
+        "ml": ["വാഷിംഗ് മെഷീൻ"]
+      }
+    }
+  },
+  "parts": {
+    "capacitor": {"label": "Capacitor", "terms": {"all": ["capacitor"], "ta": ["கெபாசிட்டர்", "கேபாசிட்டர்", "கபாசிட்டர்", "கப்பாசிட்டர்"], "te": ["కెపాసిటర్"], "kn": ["ಕೆಪಾಸಿಟರ್"], "ml": ["കപ്പാസിറ്റർ"]}},
+    "compressor": {"label": "Compressor", "terms": {"all": ["compressor"], "ta": ["கம்ப்ரசர்"], "te": ["కంప్రెసర్"], "kn": ["ಕಂಪ್ರೆಸರ್"], "ml": ["കംപ്രസ്സർ"]}},
+    "filter": {"label": "Filter", "terms": {"all": ["filter"], "ta": ["ஃபில்டர்", "பில்டர்"], "te": ["ఫిల్టర్"], "kn": ["ಫಿಲ್ಟರ್"], "ml": ["ഫിൽട്ടർ"]}},
+    "pipe": {"label": "Pipe", "terms": {"all": ["pipe"], "ta": ["பைப்"], "te": ["పైప్"], "kn": ["ಪೈಪ್"], "ml": ["പൈപ്പ്"]}},
+    "tap": {"label": "Tap", "terms": {"all": ["tap"], "ta": ["டேப்", "குழாய்"], "te": ["ట్యాప్", "కుళాయి"], "kn": ["ಟ್ಯಾಪ್", "ನಲ್ಲಿ"], "ml": ["ടാപ്പ്"]}},
+    "switch": {"label": "Switch", "terms": {"all": ["switch"], "ta": ["ஸ்விட்ச்"], "te": ["స్విచ్"], "kn": ["ಸ್ವಿಚ್"], "ml": ["സ്വിച്ച്"]}},
+    "motor": {"label": "Motor", "terms": {"all": ["motor"], "ta": ["மோட்டார்"], "te": ["మోటార్"], "kn": ["ಮೋಟಾರ್"], "ml": ["മോട്ടോർ"]}},
+    "wire": {"label": "Wire", "terms": {"all": ["wire", "cable"], "ta": ["வயர்"], "te": ["వైర్"], "kn": ["ವೈರ್"], "ml": ["വയർ"]}},
+    "bearing": {"label": "Bearing", "terms": {"all": ["bearing"], "ta": ["பேரிங்"], "te": ["బేరింగ్"], "kn": ["ಬೇರಿಂಗ್"], "ml": ["ബെയറിംഗ്"]}},
+    "fuse": {"label": "Fuse", "terms": {"all": ["fuse"], "ta": ["ஃபியூஸ்"], "te": ["ఫ్యూజ్"], "kn": ["ಫ್ಯೂಸ್"], "ml": ["ഫ്യൂസ്"]}}
+  }
+}

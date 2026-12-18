@@ -1,0 +1,64 @@
+{
+  "code": "te",
+  "name": "Telugu",
+  "native": "తెలుగు",
+  "bcp47": "te-IN",
+  "whisper": "te",
+  "intents": {
+    "CREATE_JOB": [
+      "repair chesanu", "service chesanu", "fix chesanu", "sari chesanu", "service done", "job done",
+      "chesanu", "cheshanu", "chesaanu", "marchanu", "marchaanu", "saripetanu", "fixed", "repaired", "replaced", "installed", "serviced",
+      "రిపేర్ చేశాను", "సర్వీస్ చేశాను", "సరిచేశాను", "బాగు చేశాను", "చేశాను", "చేసాను", "మార్చాను"
+    ],
+    "LOG_PAYMENT": [
+      "dabbulu ichharu", "dabbulu icharu", "ichharu", "ichcharu", "ichadu", "ichindi", "icharu", "teesukunnanu", "tisukunnanu", "paid", "payment", "advance", "received",
+      "డబ్బులు ఇచ్చారు", "ఇచ్చారు", "ఇచ్చాడు", "ఇచ్చింది", "తీసుకున్నాను", "అడ్వాన్స్", "పేమెంట్"
+    ],
+    "QUERY": [
+      "entha ivvali", "entha baaki", "entha", "enta", "baaki", "balance", "pending", "dues", "ivvali", "ivvaali",
+      "ఎంత ఇవ్వాలి", "ఎంత", "బాకీ", "ఇవ్వాలి", "బ్యాలెన్స్", "పెండింగ్"
+    ]
+  },
+  "query_dues": ["evaru evaru", "andaru", "everyone", "all customers", "dues list", "pending list", "ఎవరెవరు", "అందరూ", "బాకీల జాబితా"],
+  "query_month": ["ee nela", "ee masam", "this month", "monthly", "ఈ నెల", "ఈ మాసం"],
+  "dative": ["-gariki", "-ki", "-ku", "గారికి", "కి", "కు"],
+  "stopwords": ["rupayalu", "rupees", "rs", "ac", "evaru", "ee", "రూపాయలు", "రూపాయి", "ఏసీ", "ఎవరు", "ఈ", "ఈరోజు", "నిన్న"],
+  "numbers": {
+    "words": {
+      "okati": 1, "rendu": 2, "moodu": 3, "nalugu": 4, "aidu": 5, "aaru": 6, "edu": 7, "enimidi": 8, "tommidi": 9, "padi": 10,
+      "iravai": 20, "muppai": 30, "nalabhai": 40, "yabhai": 50, "aravai": 60, "debbai": 70, "enabhai": 80, "tombhai": 90,
+      "ఒకటి": 1, "రెండు": 2, "మూడు": 3, "నాలుగు": 4, "ఐదు": 5, "ఆరు": 6, "ఏడు": 7, "ఎనిమిది": 8, "తొమ్మిది": 9, "పది": 10,
+      "ఇరవై": 20, "ముప్పై": 30, "నలభై": 40, "యాభై": 50, "అరవై": 60, "డెబ్బై": 70, "ఎనభై": 80, "తొంభై": 90
+    },
+    "hundred": ["nooru", "vanda", "vandalu", "వంద", "వందలు", "నూరు"],
+    "thousand": ["veyyi", "velu", "vela", "వెయ్యి", "వేలు", "వేల"]
+  },
+  "templates": {
+    "payment_reminder": "నమస్కారం {name}, {service} సేవకు ₹{amount} బాకీ ఉంది. ధన్యవాదాలు.",
+    "service_reminder": "నమస్కారం {name}, మీ తదుపరి {service} చేయాల్సిన సమయం వచ్చింది. అనుకూలమైన రోజు చెప్పండి.",
+    "balance_owes": "{name} ₹{amount} ఇవ్వాలి.",
+    "balance_clear": "{name} గారికి బాకీ లేదు.",
+    "balance_advance": "{name} ₹{amount} అడ్వాన్స్ ఇచ్చారు.",
+    "unknown_customer": "{name} కనబడలేదు.",
+    "ask_customer": "ఏ కస్టమర్?",
+    "dues_total": "{count} మంది కస్టమర్లు మొత్తం ₹{amount} ఇవ్వాలి.",
+    "dues_none": "బాకీలు ఏవీ లేవు.",
+    "month_summary": "ఈ నెల: ఛార్జీలు ₹{charges}, వసూళ్లు ₹{collected}.",
+    "saved_job": "సేవ్ అయింది: {name}, {service}, ₹{amount}.",
+    "saved_payment": "సేవ్ అయింది: {name} ₹{amount} ఇచ్చారు."
+  },
+  "status_labels": {
+    "NO_ACTIVITY": "లావాదేవీలు లేవు",
+    "ADVANCE": "అడ్వాన్స్",
+    "SETTLED": "పూర్తయింది",
+    "PARTIAL": "కొంత చెల్లించారు",
+    "PENDING": "బాకీ"
+  },
+  "samples": [
+    "Ramesh-ki AC service chesanu, 500 ichharu",
+    "Suresh 300 ichharu",
+    "Ramesh entha ivvali?",
+    "రమేష్‌కి ఏసీ సర్వీస్ చేశాను, ఐదు వందలు ఇచ్చారు",
+    "రమేష్ ఎంత ఇవ్వాలి?"
+  ]
+}

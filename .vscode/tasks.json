@@ -1,0 +1,38 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "1. Setup (venv + install)",
+      "type": "shell",
+      "windows": { "command": "scripts\\setup.bat" },
+      "linux": { "command": "bash scripts/setup.sh" },
+      "osx": { "command": "bash scripts/setup.sh" },
+      "problemMatcher": []
+    },
+    {
+      "label": "1b. Setup with speech recognition (Whisper)",
+      "type": "shell",
+      "windows": { "command": "scripts\\setup.bat --asr" },
+      "linux": { "command": "bash scripts/setup.sh --asr" },
+      "osx": { "command": "bash scripts/setup.sh --asr" },
+      "problemMatcher": []
+    },
+    {
+      "label": "2. Run WorkMate",
+      "type": "shell",
+      "windows": { "command": ".venv\\Scripts\\python run.py --reload" },
+      "linux": { "command": ".venv/bin/python run.py --reload" },
+      "osx": { "command": ".venv/bin/python run.py --reload" },
+      "isBackground": true,
+      "problemMatcher": []
+    },
+    {
+      "label": "3. Run tests",
+      "type": "shell",
+      "windows": { "command": ".venv\\Scripts\\python -m pytest -q" },
+      "linux": { "command": ".venv/bin/python -m pytest -q" },
+      "osx": { "command": ".venv/bin/python -m pytest -q" },
+      "problemMatcher": []
+    }
+  ]
+}

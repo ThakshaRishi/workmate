@@ -1,0 +1,52 @@
+{
+  "code": "en",
+  "name": "English",
+  "native": "English",
+  "bcp47": "en-IN",
+  "whisper": "en",
+  "intents": {
+    "CREATE_JOB": ["service done", "job done", "fixed", "repaired", "replaced", "changed", "installed", "serviced", "completed", "cleaned", "done"],
+    "LOG_PAYMENT": ["paid", "gave", "payment", "advance", "received", "collected", "cash", "gpay", "upi"],
+    "QUERY": ["how much", "balance", "owes", "owe", "pending", "dues", "outstanding", "remaining", "baaki"]
+  },
+  "query_dues": ["everyone", "all customers", "dues list", "pending list", "who owes", "who all"],
+  "query_month": ["this month", "monthly", "month total"],
+  "dative": ["for ", "to "],
+  "stopwords": ["does", "do", "is", "are", "the", "for", "a", "an", "to", "of", "has", "have", "much", "many", "what", "how", "ac", "rs", "rupees", "rupee", "and", "from", "by", "he", "she", "they", "customer", "today", "yesterday", "me", "my", "money", "who", "all"],
+  "numbers": {
+    "words": {
+      "zero": 0, "one": 1, "two": 2, "three": 3, "four": 4, "five": 5, "six": 6, "seven": 7, "eight": 8, "nine": 9, "ten": 10,
+      "eleven": 11, "twelve": 12, "thirteen": 13, "fourteen": 14, "fifteen": 15, "sixteen": 16, "seventeen": 17, "eighteen": 18, "nineteen": 19,
+      "twenty": 20, "thirty": 30, "forty": 40, "fifty": 50, "sixty": 60, "seventy": 70, "eighty": 80, "ninety": 90
+    },
+    "hundred": ["hundred"],
+    "thousand": ["thousand"]
+  },
+  "templates": {
+    "payment_reminder": "Hello {name}, this is a friendly reminder that ₹{amount} is pending for the {service} service. Thank you.",
+    "service_reminder": "Hello {name}, it is time for your next {service}. Please let me know a convenient day.",
+    "balance_owes": "{name} owes ₹{amount}.",
+    "balance_clear": "{name} has no dues.",
+    "balance_advance": "{name} has paid ₹{amount} in advance.",
+    "unknown_customer": "I could not find {name}.",
+    "ask_customer": "Which customer?",
+    "dues_total": "{count} customers owe ₹{amount} in total.",
+    "dues_none": "No pending dues.",
+    "month_summary": "This month: charges ₹{charges}, collected ₹{collected}.",
+    "saved_job": "Saved: {name}, {service}, ₹{amount}.",
+    "saved_payment": "Saved: {name} paid ₹{amount}."
+  },
+  "status_labels": {
+    "NO_ACTIVITY": "No activity",
+    "ADVANCE": "Advance paid",
+    "SETTLED": "Settled",
+    "PARTIAL": "Partly paid",
+    "PENDING": "Pending"
+  },
+  "samples": [
+    "Ramesh AC service done, paid 500",
+    "Suresh paid 300",
+    "How much does Ramesh owe",
+    "Who owes me money"
+  ]
+}

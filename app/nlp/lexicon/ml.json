@@ -1,0 +1,68 @@
+{
+  "code": "ml",
+  "name": "Malayalam",
+  "native": "മലയാളം",
+  "bcp47": "ml-IN",
+  "whisper": "ml",
+  "intents": {
+    "CREATE_JOB": [
+      "repair cheythu", "service cheythu", "fix cheythu", "sariyaakki", "sheriyaakki", "service done", "job done",
+      "cheythu", "cheythi", "maatti", "mattiyirunnu", "fixed", "repaired", "replaced", "installed", "serviced",
+      "റിപ്പയർ ചെയ്തു", "സർവീസ് ചെയ്തു", "ശരിയാക്കി", "ശരിയാക്കിയത്", "ചെയ്തു", "മാറ്റി"
+    ],
+    "LOG_PAYMENT": [
+      "paisa thannu", "panam thannu", "thannu", "thannirunnu", "kodutthu", "koduthu", "vaangi", "paid", "payment", "advance", "received",
+      "പണം തന്നു", "തന്നു", "കൊടുത്തു", "വാങ്ങി", "അഡ്വാൻസ്", "പേയ്‌മെന്റ്"
+    ],
+    "QUERY": [
+      "ethra tharanam", "ethra baaki", "ethra", "baaki", "balance", "pending", "dues", "tharanam", "kodukkanam",
+      "എത്ര തരണം", "എത്ര ബാക്കി", "എത്ര", "ബാക്കി", "തരണം", "കൊടുക്കണം", "ബാലൻസ്", "പെൻഡിംഗ്"
+    ]
+  },
+  "query_dues": ["aarellaam", "ellaavarum", "everyone", "all customers", "dues list", "pending list", "ആരൊക്കെ", "എല്ലാവരും", "ബാക്കി ലിസ്റ്റ്"],
+  "query_month": ["ee maasam", "ee masam", "this month", "monthly", "ഈ മാസം"],
+  "dative": ["-inu", "-nu", "-kku", "-ku", "ിന്", "ിനു", "ക്ക്", "ക്കു"],
+  "stopwords": ["roopa", "rupees", "rs", "ac", "aaru", "ee", "രൂപ", "എസി", "ആര്", "ഈ", "ഇന്ന്", "ഇന്നലെ"],
+  "numbers": {
+    "words": {
+      "onnu": 1, "randu": 2, "moonnu": 3, "naalu": 4, "anchu": 5, "aaru": 6, "ezhu": 7, "ettu": 8, "ombathu": 9, "pathu": 10,
+      "irupathu": 20, "muppathu": 30, "naalpathu": 40, "ampathu": 50, "arupathu": 60, "ezhupathu": 70, "enpathu": 80, "thonnooru": 90,
+      "irunooru": 200, "munnooru": 300, "naanooru": 400, "anjooru": 500, "arunooru": 600, "ezhunooru": 700, "ennooru": 800, "thollaayiram": 900,
+      "randaayiram": 2000, "moonaayiram": 3000, "naalaayiram": 4000, "ayyaayiram": 5000, "aaraayiram": 6000, "ezhaayiram": 7000, "ettaayiram": 8000, "pathaayiram": 10000,
+      "ഒന്ന്": 1, "രണ്ട്": 2, "മൂന്ന്": 3, "നാല്": 4, "അഞ്ച്": 5, "ആറ്": 6, "ഏഴ്": 7, "എട്ട്": 8, "ഒമ്പത്": 9, "പത്ത്": 10,
+      "ഇരുപത്": 20, "മുപ്പത്": 30, "നാല്പത്": 40, "അമ്പത്": 50, "അറുപത്": 60, "എഴുപത്": 70, "എൺപത്": 80, "തൊണ്ണൂറ്": 90,
+      "ഇരുനൂറ്": 200, "മുന്നൂറ്": 300, "നാനൂറ്": 400, "അഞ്ഞൂറ്": 500, "അറുനൂറ്": 600, "എഴുനൂറ്": 700, "എണ്ണൂറ്": 800, "തൊള്ളായിരം": 900,
+      "രണ്ടായിരം": 2000, "മൂവായിരം": 3000, "നാലായിരം": 4000, "അയ്യായിരം": 5000, "ആറായിരം": 6000, "ഏഴായിരം": 7000, "എണ്ണായിരം": 8000, "പതിനായിരം": 10000
+    },
+    "hundred": ["nooru", "നൂറ്"],
+    "thousand": ["aayiram", "ആയിരം"]
+  },
+  "templates": {
+    "payment_reminder": "നമസ്കാരം {name}, {service} സേവനത്തിന് ₹{amount} ബാക്കിയുണ്ട്. നന്ദി.",
+    "service_reminder": "നമസ്കാരം {name}, നിങ്ങളുടെ അടുത്ത {service} ചെയ്യാനുള്ള സമയമായി. സൗകര്യമുള്ള ദിവസം അറിയിക്കുക.",
+    "balance_owes": "{name} ₹{amount} തരാനുണ്ട്.",
+    "balance_clear": "{name}ക്ക് ബാക്കി ഇല്ല.",
+    "balance_advance": "{name} ₹{amount} അഡ്വാൻസ് തന്നിട്ടുണ്ട്.",
+    "unknown_customer": "{name} കണ്ടില്ല.",
+    "ask_customer": "ഏത് ഉപഭോക്താവ്?",
+    "dues_total": "{count} ഉപഭോക്താക്കൾ ആകെ ₹{amount} തരാനുണ്ട്.",
+    "dues_none": "ബാക്കി ഒന്നുമില്ല.",
+    "month_summary": "ഈ മാസം: നിരക്ക് ₹{charges}, പിരിവ് ₹{collected}.",
+    "saved_job": "സേവ് ചെയ്തു: {name}, {service}, ₹{amount}.",
+    "saved_payment": "സേവ് ചെയ്തു: {name} ₹{amount} തന്നു."
+  },
+  "status_labels": {
+    "NO_ACTIVITY": "ഇടപാടില്ല",
+    "ADVANCE": "അഡ്വാൻസ്",
+    "SETTLED": "തീർന്നു",
+    "PARTIAL": "ഭാഗികമായി നൽകി",
+    "PENDING": "ബാക്കി"
+  },
+  "samples": [
+    "Ramesh-inu AC service cheythu, 500 thannu",
+    "Suresh 300 thannu",
+    "Ramesh ethra tharanam?",
+    "രമേഷിന് എസി സർവീസ് ചെയ്തു, അഞ്ഞൂറ് തന്നു",
+    "രമേഷ് എത്ര തരണം?"
+  ]
+}
